@@ -1,0 +1,4 @@
+so i have exam in computer networks and paper pattern is four 4 markers (2 from each unit) and rest are mcqs - total 40 marks (RIGHT NOW ONLY UNIT 4 IS UPLAODED)
+slides are hard to understand so please make a prpoer notes pdf for it in exact order of slides same topic wise and explain them nicely and thoroughly so i understand everything (refer the textbook attached as well and see the questions sent in screenshot which are there in textbook so get them also if u can in the notes pdf ) and yea don’t add extra information for no reason as well 
+all notes should be proper and aligned with slides and explained topic wise as per slides and yea inlcuding diagrams if needed
+don’t miss any topics at all at any cost and also don't miss out few small imp wordings of slides and yea mention those as well and all the topics in the pdf should be in same order from slides.
